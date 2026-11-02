@@ -1,0 +1,14 @@
+{"pair":[1,1],"case":0,"reflex_C":13,"nodes":143,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":1,"reflex_C":14,"nodes":103,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":2,"reflex_C":14,"nodes":103,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":3,"reflex_C":14,"nodes":31,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":4,"reflex_C":14,"nodes":31,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":5,"reflex_C":14,"nodes":41,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":6,"reflex_C":14,"nodes":119,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":7,"reflex_C":14,"nodes":119,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":8,"reflex_C":14,"nodes":119,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":9,"reflex_C":14,"nodes":189,"status":"INFEASIBLE"}
+{"pair":[1,1],"case":10,"reflex_C":14,"nodes":151,"status":"INFEASIBLE"}
+{"pair":[2,0],"case":0,"reflex_C":14,"nodes":181,"status":"INFEASIBLE"}
+{"pair":[2,0],"case":1,"reflex_C":14,"nodes":197,"status":"INFEASIBLE"}
+{"cases":13,"all_below27_infeasible":true,"positive_control_corners":27}

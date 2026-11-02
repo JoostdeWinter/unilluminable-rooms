@@ -1,0 +1,4 @@
+rooms verified: 50 | congruence types: 15
+orbit sizes: [(2, 5), (4, 10)]
+tiles per type: [(42, 15)]
+reflex C per type: [(14, 15)]

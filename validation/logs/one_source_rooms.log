@@ -1,0 +1,7 @@
+PASS: 30-30 star: 12 corners, 12 nonoverlapping radial tiles; each outer extension fills a C point.
+PASS: 45-45 pinwheel: 12 corners, area 6, only interior lattice point (0,0), corner condition.
+PASS: 45-45 minimum equality: 16 repair patterns, exactly 2 valid orientations, 1 D4 type.
+PASS: square room: 16 corners, area 8, only interior lattice point (0,0), corner condition.
+PASS: square minimum candidates: 16 repair patterns, exactly 2 valid orientations; all other patterns need at least 2 extra cells.
+PASS: square room is star-shaped about (0,0); no other interior point is dark from that source.
+PASS: four boundary A corners identified; their all-reflection invisibility follows from the parity theorem.

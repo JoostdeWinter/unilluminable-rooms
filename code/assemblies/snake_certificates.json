@@ -1,0 +1,236 @@
+[
+  {
+    "family": "straight",
+    "sources": 2,
+    "corners": 24,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 3,
+    "corners": 36,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 4,
+    "corners": 48,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 5,
+    "corners": 60,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 6,
+    "corners": 72,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 7,
+    "corners": 84,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 8,
+    "corners": 96,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 9,
+    "corners": 108,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 10,
+    "corners": 120,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 11,
+    "corners": 132,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 12,
+    "corners": 144,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 13,
+    "corners": 156,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 14,
+    "corners": 168,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 15,
+    "corners": 180,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 16,
+    "corners": 192,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 17,
+    "corners": 204,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 18,
+    "corners": 216,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 19,
+    "corners": 228,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 20,
+    "corners": 240,
+    "passed": true
+  },
+  {
+    "family": "straight",
+    "sources": 21,
+    "corners": 252,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 3,
+    "corners": 36,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 4,
+    "corners": 48,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 5,
+    "corners": 60,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 6,
+    "corners": 72,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 7,
+    "corners": 84,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 8,
+    "corners": 96,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 9,
+    "corners": 108,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 10,
+    "corners": 120,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 11,
+    "corners": 132,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 12,
+    "corners": 144,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 13,
+    "corners": 156,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 14,
+    "corners": 168,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 15,
+    "corners": 180,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 16,
+    "corners": 192,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 17,
+    "corners": 204,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 18,
+    "corners": 216,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 19,
+    "corners": 228,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 20,
+    "corners": 240,
+    "passed": true
+  },
+  {
+    "family": "bent",
+    "sources": 21,
+    "corners": 252,
+    "passed": true
+  }
+]

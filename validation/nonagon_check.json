@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "corners": 9,
+  "interior_A_points": 0,
+  "boundary_A_points": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      6,
+      0
+    ]
+  ],
+  "tile_count": 9
+}

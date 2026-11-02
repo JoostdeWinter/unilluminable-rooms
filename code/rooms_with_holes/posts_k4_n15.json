@@ -1,0 +1,8 @@
+{
+ "kmax": 4,
+ "nmax": 15,
+ "tile_budget": 29,
+ "source_distance": 15,
+ "counts": {},
+ "types": {}
+}

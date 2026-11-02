@@ -1,0 +1,10 @@
+# The default `python run_checks.py` needs only Python's standard library
+# and a separate Node.js installation. None of the packages below is needed
+# for the default checks.
+# Install these only to redraw the figures or to run the optional programs.
+matplotlib>=3.7
+numpy>=1.24
+scipy>=1.11
+ortools>=9.9
+# Only for the optional trapezoid search in code/trapezoid_rings/examples.py:
+shapely>=2.0

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "arithmetic": "integers and exact fractions",
+  "simple_polygon_corners": 27,
+  "holes": 0,
+  "triangles": 42,
+  "wall_reflections_preserve_A_and_C": true,
+  "C_points_in_closed_room": 14,
+  "all_C_are_270_degree_corners": true,
+  "interior_B_encoded": [
+    [
+      2,
+      -2
+    ],
+    [
+      6,
+      -2
+    ]
+  ],
+  "flat_boundary_B_count": 8,
+  "sources_encoded": [
+    [
+      0,
+      0
+    ],
+    [
+      8,
+      0
+    ]
+  ],
+  "conclusion": "Together with the unfolding lemma: no finite ordinary reflecting path joins the sources."
+}

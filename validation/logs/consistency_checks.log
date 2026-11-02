@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "invalid_summaries_rejected": 10,
+  "negative_controls": [
+    "tri_two_T28_n25:duplicated_pair",
+    "tri_two_T28_n25:wrong_budget",
+    "tri_two_T28_n25:restricted_lower_count",
+    "tri_two_T28_n25:incomplete",
+    "tri_two_T28_n25:wrong_saved_room_count",
+    "square_two_T22_n34:duplicated_pair",
+    "square_two_T22_n34:wrong_budget",
+    "square_two_T22_n34:restricted_lower_count",
+    "square_two_T22_n34:incomplete",
+    "square_two_T22_n34:wrong_saved_room_count"
+  ],
+  "letter_1996_figure3b_pinched_type": 2,
+  "letter_1996_figure3b_contact_point": [
+    0,
+    -2
+  ],
+  "letter_1996_figure3a_partition_type": 5,
+  "thomson_2001_square_hole_pinched_type": 4,
+  "thomson_2001_triangular_hole_pinched_type": 2,
+  "published_hole_free_rooms": {
+    "castro_1997_24gon": "T24-003",
+    "tokarsky_1996_figure2_24gon": "T24-008",
+    "thomson_2001_24gon": "T24-012",
+    "tokarsky_1995_figure9_rectilinear": "S34-001"
+  },
+  "tokarsky_post_room_18_sides_type": 3,
+  "one_source_rooms": {
+    "12_sides": {
+      "rooms": 2,
+      "types": 1
+    },
+    "13_sides": {
+      "rooms": 24,
+      "types": 3,
+      "containing_pinwheel": 0
+    }
+  }
+}

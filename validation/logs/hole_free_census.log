@@ -1,0 +1,198 @@
+{
+  "description": "Exact integer checks of the completed census: geometry, tiles, symmetry orbits, search summaries and catalogue identifiers.",
+  "datasets": [
+    {
+      "dataset": "tri_two_T28_n25",
+      "rooms_verified": 356,
+      "exact_geometry_passed": true,
+      "groups": [
+        {
+          "sources": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "corners": 24,
+          "rooms": 48,
+          "types": 12,
+          "euclidean_congruence_types": 12,
+          "group_order": 4,
+          "orbit_sizes": {
+            "4": 12
+          },
+          "T_M_f": {
+            "(27, 2, 1)": 48
+          }
+        },
+        {
+          "sources": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "corners": 25,
+          "rooms": 260,
+          "types": 65,
+          "euclidean_congruence_types": 65,
+          "group_order": 4,
+          "orbit_sizes": {
+            "4": 65
+          },
+          "T_M_f": {
+            "(28, 2, 1)": 260
+          }
+        },
+        {
+          "sources": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "corners": 25,
+          "rooms": 48,
+          "types": 24,
+          "euclidean_congruence_types": 24,
+          "group_order": 2,
+          "orbit_sizes": {
+            "2": 24
+          },
+          "T_M_f": {
+            "(27, 2, 0)": 24,
+            "(28, 2, 1)": 24
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "square_two_T22_n34",
+      "rooms_verified": 40,
+      "exact_geometry_passed": true,
+      "groups": [
+        {
+          "sources": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "corners": 34,
+          "rooms": 24,
+          "types": 6,
+          "euclidean_congruence_types": 6,
+          "group_order": 4,
+          "orbit_sizes": {
+            "4": 6
+          },
+          "T_M_f": {
+            "(19, 2, 2)": 24
+          }
+        },
+        {
+          "sources": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "corners": 34,
+          "rooms": 14,
+          "types": 7,
+          "euclidean_congruence_types": 7,
+          "group_order": 2,
+          "orbit_sizes": {
+            "2": 7
+          },
+          "T_M_f": {
+            "(19, 2, 2)": 14
+          }
+        },
+        {
+          "sources": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "corners": 34,
+          "rooms": 2,
+          "types": 1,
+          "euclidean_congruence_types": 1,
+          "group_order": 4,
+          "orbit_sizes": {
+            "2": 1
+          },
+          "T_M_f": {
+            "(19, 2, 2)": 2
+          }
+        }
+      ]
+    }
+  ],
+  "searches": [
+    {
+      "dataset": "tri_two_T28_n25",
+      "displacements_completed": 77,
+      "seconds": 3.837432384490967,
+      "completed": true
+    },
+    {
+      "dataset": "square_two_T22_n34",
+      "displacements_completed": 35,
+      "seconds": 13.409796237945557,
+      "completed": true
+    }
+  ],
+  "independent_square_search": {
+    "cell_budget": 21,
+    "complete": true,
+    "processed_states": 2747,
+    "stable_states": 2747,
+    "closure_states": 80891,
+    "seconds": 2.4886465072631836,
+    "best_corners": 34,
+    "optimal_shape_count": 14,
+    "exact_shapes_match_pair_search": true
+  },
+  "catalogue_id_validation": {
+    "verified_ids": 115,
+    "counts": {
+      "T24": 12,
+      "T25": 89,
+      "S34": 14
+    },
+    "exact_coordinate_match": true
+  },
+  "source_sha256": {
+    "room_search.py": "cc255bb41b7c76e755872054099506d28f0da9ae94e460c231918f44f252f779",
+    "room_search_shared_grid.py": "ab5be0e8112d7a77ff660098b833c629ccc638d2b70ab6406f93f0f48643aecd",
+    "enumerate_orthogonal.py": "ce672bcc90b3f2a6d05e7b97828fbe572f23fae6421347f8e1e239da8b07c343",
+    "validate_census.py": "78dd95e66632bf5ecaa6d5c2db3c57097ddcfb1b7657aa3cfc5284d56c91d795"
+  }
+}

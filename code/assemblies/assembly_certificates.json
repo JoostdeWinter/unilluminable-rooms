@@ -1,0 +1,129 @@
+{
+  "degree3_tree": {
+    "passed": true,
+    "n_sources": 4,
+    "connectors": 3,
+    "holes": 0,
+    "corners": 48,
+    "loop_corner_counts": [
+      48
+    ],
+    "triangles": 57,
+    "flat_A_points": [
+      [
+        -2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "exact_interior_lattice_points": [
+      [
+        -4,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "source_connector_incidence": {
+      "E0": [
+        "S0",
+        "S1"
+      ],
+      "E1": [
+        "S1",
+        "S3"
+      ],
+      "E2": [
+        "S1",
+        "S2"
+      ]
+    },
+    "module_Euler_characteristic": 1,
+    "module_attachment_pattern_verified": true
+  },
+  "closed_snake": {
+    "passed": true,
+    "n_sources": 4,
+    "connectors": 4,
+    "holes": 1,
+    "corners": 48,
+    "loop_corner_counts": [
+      36,
+      12
+    ],
+    "triangles": 60,
+    "flat_A_points": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "exact_interior_lattice_points": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "source_connector_incidence": {
+      "E0": [
+        "S0",
+        "S2"
+      ],
+      "E1": [
+        "S2",
+        "S3"
+      ],
+      "E2": [
+        "S1",
+        "S3"
+      ],
+      "E3": [
+        "S0",
+        "S1"
+      ]
+    },
+    "module_Euler_characteristic": 0,
+    "module_attachment_pattern_verified": true
+  }
+}

@@ -1,0 +1,5 @@
+12 {'rooms': 2, 'types': 1, 'tiles': {12: 2}}
+13 {'rooms': 24, 'types': 3, 'tiles': {13: 24}}
+14 {'rooms': 20, 'types': 4, 'tiles': {14: 20}}
+15 {'rooms': 152, 'types': 19, 'tiles': {15: 96, 16: 56}}
+16 {'rooms': 530, 'types': 67, 'tiles': {16: 338, 17: 192}}

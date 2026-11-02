@@ -1,0 +1,487 @@
+{
+  "mode": "square",
+  "one_source": false,
+  "budget": 22,
+  "nmax": 34,
+  "nmin": 0,
+  "complete": true,
+  "pairs": 35,
+  "records": [
+    {
+      "pair": [
+        2,
+        0
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 1
+      }
+    },
+    {
+      "pair": [
+        2,
+        2
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 1660,
+        "locally_valid": 110
+      }
+    },
+    {
+      "pair": [
+        4,
+        0
+      ],
+      "group_order": 4,
+      "counts": {
+        "34": {
+          "rooms": 24,
+          "types": 6,
+          "T": {
+            "19": 24
+          }
+        }
+      },
+      "stats": {
+        "visited": 5418,
+        "locally_valid": 28
+      }
+    },
+    {
+      "pair": [
+        4,
+        2
+      ],
+      "group_order": 2,
+      "counts": {
+        "34": {
+          "rooms": 14,
+          "types": 7,
+          "T": {
+            "19": 14
+          }
+        }
+      },
+      "stats": {
+        "visited": 9681,
+        "locally_valid": 151,
+        "connectivity_pruned": 26
+      }
+    },
+    {
+      "pair": [
+        4,
+        4
+      ],
+      "group_order": 4,
+      "counts": {
+        "34": {
+          "rooms": 2,
+          "types": 1,
+          "T": {
+            "19": 2
+          }
+        }
+      },
+      "stats": {
+        "visited": 8168,
+        "locally_valid": 278,
+        "connectivity_pruned": 204
+      }
+    },
+    {
+      "pair": [
+        6,
+        0
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 14961,
+        "locally_valid": 300,
+        "connectivity_pruned": 120
+      }
+    },
+    {
+      "pair": [
+        6,
+        2
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 11488,
+        "locally_valid": 310,
+        "connectivity_pruned": 216
+      }
+    },
+    {
+      "pair": [
+        6,
+        4
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 8372,
+        "locally_valid": 290,
+        "connectivity_pruned": 277
+      }
+    },
+    {
+      "pair": [
+        6,
+        6
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 5119,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        8,
+        0
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 5857,
+        "locally_valid": 324,
+        "connectivity_pruned": 308
+      }
+    },
+    {
+      "pair": [
+        8,
+        2
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 9275,
+        "locally_valid": 292,
+        "connectivity_pruned": 283
+      }
+    },
+    {
+      "pair": [
+        8,
+        4
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 5673,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        8,
+        6
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 5799,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        8,
+        8
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 5989,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        10,
+        0
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 5038,
+        "locally_valid": 260,
+        "connectivity_pruned": 258
+      }
+    },
+    {
+      "pair": [
+        10,
+        2
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 7267,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        10,
+        4
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 5051,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        10,
+        6
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 6623,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        10,
+        8
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 6421,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        10,
+        10
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 5195,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        12,
+        0
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 4955,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        12,
+        2
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 11487,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        12,
+        4
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 5135,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        12,
+        6
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 8719,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        12,
+        8
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 5065,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        12,
+        10
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 5195,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        12,
+        12
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 7419,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        14,
+        0
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 4359,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        14,
+        2
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 8723,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        14,
+        4
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 5135,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        14,
+        6
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 7423,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        14,
+        8
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 4619,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        14,
+        10
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 5175,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        14,
+        12
+      ],
+      "group_order": 2,
+      "counts": {},
+      "stats": {
+        "visited": 7431,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    },
+    {
+      "pair": [
+        14,
+        14
+      ],
+      "group_order": 4,
+      "counts": {},
+      "stats": {
+        "visited": 5107,
+        "locally_valid": 196,
+        "connectivity_pruned": 196
+      }
+    }
+  ],
+  "seconds": 13.409796237945557
+}

@@ -1,0 +1,189 @@
+{
+  "all_geometric_hypotheses_verified": true,
+  "corners": 32,
+  "simple": true,
+  "holes": 0,
+  "slits": 0,
+  "sources": [
+    [
+      0,
+      0
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "source_orbits": [
+    [
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        -4,
+        0
+      ],
+      [
+        4,
+        0
+      ]
+    ]
+  ],
+  "passable_blockers": [
+    {
+      "point": [
+        0,
+        -1
+      ],
+      "location": "straight wall"
+    },
+    {
+      "point": [
+        0,
+        1
+      ],
+      "location": "straight wall"
+    }
+  ],
+  "genuine_corner_blockers": [
+    [
+      -5,
+      -1
+    ],
+    [
+      -5,
+      0
+    ],
+    [
+      -5,
+      1
+    ],
+    [
+      -4,
+      -1
+    ],
+    [
+      -4,
+      1
+    ],
+    [
+      -3,
+      -1
+    ],
+    [
+      -3,
+      0
+    ],
+    [
+      -3,
+      1
+    ],
+    [
+      -2,
+      -1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      -1
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      -1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      -1
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "one_reflection_paths": [
+    {
+      "path": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "reflections": 1,
+      "valid": true
+    },
+    {
+      "path": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          -4,
+          0
+        ]
+      ],
+      "reflections": 1,
+      "valid": true
+    }
+  ],
+  "straight_paths": [],
+  "proof": "Blocking lemma and symmetry theorem of the paper (Lemma 2.2, Theorem 7.4)."
+}

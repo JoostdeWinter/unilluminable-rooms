@@ -1,0 +1,411 @@
+{
+  "checked_at_utc": "2026-10-31T19:34:37+00:00",
+  "python_version": "3.13.17",
+  "full_census": false,
+  "checks": [
+    {
+      "name": "one_source_rooms",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/single_source/verify_single_source.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.03,
+      "log": "validation/logs/one_source_rooms.log"
+    },
+    {
+      "name": "one_source_census_to_16_sides",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/single_source/one_source_census.py",
+        "16",
+        "validation"
+      ],
+      "returncode": 0,
+      "details": {
+        "types_by_sides": {
+          "12": 1,
+          "13": 3,
+          "14": 4,
+          "15": 19,
+          "16": 67,
+          "17": 84,
+          "18": 253,
+          "19": 783,
+          "20": 1346
+        }
+      },
+      "seconds": 2.336,
+      "log": "validation/logs/one_source_census_to_16_sides.log"
+    },
+    {
+      "name": "hole_free_census",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/hole_free_census/validate_census.py"
+      ],
+      "returncode": 0,
+      "details": {
+        "types": {
+          "triangular24": 12,
+          "triangular25": 89,
+          "square34": 14
+        },
+        "rooms_checked": 396,
+        "source_displacements": [
+          77,
+          35
+        ]
+      },
+      "seconds": 1.326,
+      "log": "validation/logs/hole_free_census.log"
+    },
+    {
+      "name": "post_and_partition_rooms",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/rooms_with_holes/enumerate_posts.py"
+      ],
+      "returncode": 0,
+      "details": {
+        "post18": {
+          "candidates": 64,
+          "rooms": 14,
+          "types": 5
+        },
+        "post19": {
+          "candidates": 576,
+          "rooms": 84,
+          "types": 21
+        },
+        "partition20": {
+          "rooms": 28,
+          "types": 8,
+          "sides": "18 outer sides plus the two sides of the partition"
+        }
+      },
+      "seconds": 0.128,
+      "log": "validation/logs/post_and_partition_rooms.log"
+    },
+    {
+      "name": "pinched_rooms",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/rooms_with_holes/enumerate_pinched.py"
+      ],
+      "returncode": 0,
+      "details": {
+        "candidates": 256,
+        "rooms": 14,
+        "types": 4,
+        "sides": [
+          22,
+          22,
+          22,
+          22
+        ],
+        "maximal_straight_segments": [
+          22,
+          22,
+          22,
+          21
+        ],
+        "hole_corners": [
+          3,
+          3,
+          3,
+          4
+        ]
+      },
+      "seconds": 0.058,
+      "log": "validation/logs/pinched_rooms.log"
+    },
+    {
+      "name": "two_posts",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/rooms_with_holes/post_search.py",
+        "2",
+        "17"
+      ],
+      "returncode": 0,
+      "details": {
+        "least_sides": {
+          "one_post": 18,
+          "two_posts": 17,
+          "three_posts": 16
+        },
+        "rooms_with_at_most_15_sides_and_at_most_4_posts": 0,
+        "types": {
+          "two_posts_17": 6,
+          "three_posts_16": 4
+        }
+      },
+      "seconds": 12.919,
+      "log": "validation/logs/two_posts.log"
+    },
+    {
+      "name": "one_hole",
+      "status": "passed",
+      "details": {
+        "least_sides": 26,
+        "rooms": 42,
+        "types": 12
+      },
+      "seconds": 0.011,
+      "log": "validation/logs/one_hole.log"
+    },
+    {
+      "name": "three_sources",
+      "status": "passed",
+      "details": {
+        "positions_searched": 281,
+        "rooms_with_at_most_35_sides": 0,
+        "least_sides": 36
+      },
+      "seconds": 0.18,
+      "log": "validation/logs/three_sources.log"
+    },
+    {
+      "name": "wolecki_room",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/rooms_with_holes/wolecki22_match.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.028,
+      "log": "validation/logs/wolecki_room.log"
+    },
+    {
+      "name": "consistency_checks",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/consistency_checks.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.821,
+      "log": "validation/logs/consistency_checks.log"
+    },
+    {
+      "name": "snakes",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/assemblies/verify_snakes.py"
+      ],
+      "returncode": 0,
+      "details": {
+        "snakes_checked": 39,
+        "families": [
+          "straight: 2 to 21 sources",
+          "bent: 3 to 21 sources"
+        ]
+      },
+      "seconds": 0.775,
+      "log": "validation/logs/snakes.log"
+    },
+    {
+      "name": "tree_and_closed_snake",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/assemblies/verify_assemblies.py",
+        "--no-plots"
+      ],
+      "returncode": 0,
+      "details": {
+        "branching_tree": {
+          "sources": 4,
+          "connectors": 3,
+          "holes": 0,
+          "sides": 48
+        },
+        "closed_snake": {
+          "sources": 4,
+          "connectors": 4,
+          "holes": 1,
+          "sides": 48
+        }
+      },
+      "seconds": 0.042,
+      "log": "validation/logs/tree_and_closed_snake.log"
+    },
+    {
+      "name": "room27",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/minimum27/example27/verify_example.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.043,
+      "log": "validation/logs/room27.log"
+    },
+    {
+      "name": "minimum27_finite_cases",
+      "status": "passed",
+      "command": [
+        "node",
+        "code/minimum27/verify_minimum.js"
+      ],
+      "returncode": 0,
+      "details": {
+        "cases_infeasible_below_27": 13,
+        "branch_nodes": 1527,
+        "example_with_27_sides_found": true
+      },
+      "seconds": 0.676,
+      "log": "validation/logs/minimum27_finite_cases.log"
+    },
+    {
+      "name": "rooms27_enumeration",
+      "status": "passed",
+      "command": [
+        "node",
+        "code/minimum27/enumerate27.js",
+        "9",
+        "27",
+        "3"
+      ],
+      "returncode": 0,
+      "seconds": 1.635,
+      "log": "validation/logs/rooms27_enumeration.log"
+    },
+    {
+      "name": "rooms27_types",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/minimum27/check_27gons.py"
+      ],
+      "returncode": 0,
+      "details": {
+        "rooms_with_27_sides": 50,
+        "types": 15
+      },
+      "seconds": 0.272,
+      "log": "validation/logs/rooms27_types.log"
+    },
+    {
+      "name": "symmetry_rooms",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/symmetry_rooms/verify_symmetry_room.py",
+        "interior_42_room",
+        "boundary_32_room"
+      ],
+      "returncode": 0,
+      "details": {
+        "room42": true,
+        "room32": true,
+        "visible_paths_checked": 3
+      },
+      "seconds": 0.038,
+      "log": "validation/logs/symmetry_rooms.log"
+    },
+    {
+      "name": "nonagon",
+      "status": "passed",
+      "details": {
+        "passed": true,
+        "corners": 9,
+        "interior_A_points": 0,
+        "boundary_A_points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "tile_count": 9
+      },
+      "seconds": 0.008,
+      "log": "validation/logs/nonagon.log"
+    },
+    {
+      "name": "trapezoid_rings",
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "code/trapezoid_rings/verify_examples.py"
+      ],
+      "returncode": 0,
+      "details": {
+        "examples": 3,
+        "reflections": [
+          5,
+          5,
+          19
+        ],
+        "transport": "A to B"
+      },
+      "seconds": 0.054,
+      "log": "validation/logs/trapezoid_rings.log"
+    }
+  ],
+  "seconds": 21.392,
+  "passed": 19,
+  "failed": 0,
+  "all_passed": true,
+  "source_sha256": {
+    "run_checks.py": "22748673e2e145e58893556910dff2af2a67c056c6714ae97327ea6c0c62509d",
+    "code/assemblies/bent_snakes.py": "5bd164346d7873f6edbd0224c754027fdbc43a0215eda8b7ac6887a1f57f459f",
+    "code/assemblies/build_assemblies.py": "504161d7fdc6ffd7be7f5bc0b66bd443f45c9e75e1fbc17d22a236d5d8b3f621",
+    "code/assemblies/verify_assemblies.py": "54281ca58329a9c8ce1a63bca18154ee2b7b982e19657d99e99dc23fef9be444",
+    "code/assemblies/verify_snakes.py": "c81f8e106aea6fb1f2211c99085c43429783144794a53a543c34f8b57428837c",
+    "code/consistency_checks.py": "14a5550ffdfd93e9d3eb9427e88c9902fd06536896182170a4e9c5f7bc4eb267",
+    "code/figures/make_paper_figures.py": "6c0efb003797f61954cb33725a9f57af2833be84a6ef1a5445ce1c2d69247668",
+    "code/hole_free_census/enumerate_orthogonal.py": "ce672bcc90b3f2a6d05e7b97828fbe572f23fae6421347f8e1e239da8b07c343",
+    "code/hole_free_census/room_search.py": "cc255bb41b7c76e755872054099506d28f0da9ae94e460c231918f44f252f779",
+    "code/hole_free_census/room_search_shared_grid.py": "ab5be0e8112d7a77ff660098b833c629ccc638d2b70ab6406f93f0f48643aecd",
+    "code/hole_free_census/three_sources.py": "165e72ca099fc1ecc6859741573fb3a7a8d6bdb45940b22dd561cbfe3224d396",
+    "code/hole_free_census/validate_census.py": "78dd95e66632bf5ecaa6d5c2db3c57097ddcfb1b7657aa3cfc5284d56c91d795",
+    "code/minimum27/check_27gons.py": "f91ce575ffe3be07301512050b515d9b61b1ef67081a137d513dbbe46a12246f",
+    "code/minimum27/example27/verify_example.py": "aaa07314b1dfd14aceef7105510dec036a5261031656653823765cc7c086b8df",
+    "code/minimum27/independent_cp_check.py": "7b00541b10ab6e3555b2822d91d00dfcafd9626f605e082d8143bdc9a3e91ec2",
+    "code/nonagon/geometry.py": "b0694cf92ece9dc8f42aacdaf9625a74a3d1d65ec0c1b11be8995c07bc8108aa",
+    "code/rooms_with_holes/enumerate_pinched.py": "dbfeb5f6a54eba5159c2e8b48c1a502c0f4ec87a20276585e05e941d2d2d31ec",
+    "code/rooms_with_holes/enumerate_posts.py": "1b35842c2a074094e04cfa553dc4f9be705ce8ddad438664b9989dfc93ca9a4a",
+    "code/rooms_with_holes/hole_search.py": "88ef7915e50e3286555620966f6fe5b25cef0d0be568abb7bf19ef06ac2b0d9c",
+    "code/rooms_with_holes/post_search.py": "8dee819945598fe5a730d5e99b6a0d35f6a235add99b860a644e814410673396",
+    "code/rooms_with_holes/verify_posts.py": "e6f5b624d9d6d77d16b109cb0964d2879dcd07307dfc7b8c563ea443bd8891bd",
+    "code/rooms_with_holes/wolecki22_match.py": "e59ac1a312135d4be3413672c07d3b8bdb954e31dfd04f5132550de70699116d",
+    "code/single_source/one_source_census.py": "24c16ac58e3a207da8694583a1a5380f27b50360465a870e1293e84ae81ebbcd",
+    "code/single_source/verify_single_source.py": "320989ae06abe673ee98ba286645a996cac8d4dc90b4ba056da70b944d44c50e",
+    "code/symmetry_rooms/verify_symmetry_room.py": "8eaff34adae4ea8b00cb86d0e7f62109e62e003c1ab2b5bc7a33a5aec0adf3bc",
+    "code/trapezoid_rings/examples.py": "bb637c0bb17ea4703b41ccd0b88724d520283c712cae1dc8017043458efe7308",
+    "code/trapezoid_rings/verify_examples.py": "251f6f40cfb59f2564f4c0e6bd49c49156effc9b55595ef730f17feb60a70b58",
+    "code/minimum27/enumerate27.js": "d9fa9e3653c5017a1ea091a2461dc0ed37d36158286779fa1b3e98851ca37148",
+    "code/minimum27/verify_minimum.js": "5a0912f978d59af7580119e619e5590458a2665d4b983b3d38bbe574e9437b16"
+  }
+}

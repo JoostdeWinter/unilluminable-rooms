@@ -1,0 +1,40 @@
+Unilluminable rooms: offline checks
+Result: 19 passed, 0 failed
+Census searches repeated: False
+
+PASSED: one_source_rooms (0.03 s)
+PASSED: one_source_census_to_16_sides (2.34 s)
+{"types_by_sides": {"12": 1, "13": 3, "14": 4, "15": 19, "16": 67, "17": 84, "18": 253, "19": 783, "20": 1346}}
+PASSED: hole_free_census (1.33 s)
+{"rooms_checked": 396, "source_displacements": [77, 35], "types": {"square34": 14, "triangular24": 12, "triangular25": 89}}
+PASSED: post_and_partition_rooms (0.13 s)
+{"partition20": {"rooms": 28, "sides": "18 outer sides plus the two sides of the partition", "types": 8}, "post18": {"candidates": 64, "rooms": 14, "types": 5}, "post19": {"candidates": 576, "rooms": 84, "types": 21}}
+PASSED: pinched_rooms (0.06 s)
+{"candidates": 256, "hole_corners": [3, 3, 3, 4], "maximal_straight_segments": [22, 22, 22, 21], "rooms": 14, "sides": [22, 22, 22, 22], "types": 4}
+PASSED: two_posts (12.92 s)
+{"least_sides": {"one_post": 18, "three_posts": 16, "two_posts": 17}, "rooms_with_at_most_15_sides_and_at_most_4_posts": 0, "types": {"three_posts_16": 4, "two_posts_17": 6}}
+PASSED: one_hole (0.01 s)
+{"least_sides": 26, "rooms": 42, "types": 12}
+PASSED: three_sources (0.18 s)
+{"least_sides": 36, "positions_searched": 281, "rooms_with_at_most_35_sides": 0}
+PASSED: wolecki_room (0.03 s)
+PASSED: consistency_checks (0.82 s)
+PASSED: snakes (0.78 s)
+{"families": ["straight: 2 to 21 sources", "bent: 3 to 21 sources"], "snakes_checked": 39}
+PASSED: tree_and_closed_snake (0.04 s)
+{"branching_tree": {"connectors": 3, "holes": 0, "sides": 48, "sources": 4}, "closed_snake": {"connectors": 4, "holes": 1, "sides": 48, "sources": 4}}
+PASSED: room27 (0.04 s)
+PASSED: minimum27_finite_cases (0.68 s)
+{"branch_nodes": 1527, "cases_infeasible_below_27": 13, "example_with_27_sides_found": true}
+PASSED: rooms27_enumeration (1.64 s)
+PASSED: rooms27_types (0.27 s)
+{"rooms_with_27_sides": 50, "types": 15}
+PASSED: symmetry_rooms (0.04 s)
+{"room32": true, "room42": true, "visible_paths_checked": 3}
+PASSED: nonagon (0.01 s)
+{"boundary_A_points": [[0, 0], [0, 6], [6, 0]], "corners": 9, "interior_A_points": 0, "passed": true, "tile_count": 9}
+PASSED: trapezoid_rings (0.05 s)
+{"examples": 3, "reflections": [5, 5, 19], "transport": "A to B"}
+
+The programs check finite certificates and carry out the finite searches.
+The general lemmas and the reductions to finite cases are proved in the paper.

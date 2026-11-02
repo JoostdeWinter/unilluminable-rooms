@@ -1,0 +1,32 @@
+[
+  {
+    "name": "triangle_control",
+    "passed": true,
+    "tiles": 3,
+    "outer_corners": 3,
+    "hole_corners": 3,
+    "reflections": 5,
+    "winding": -1,
+    "transport": "A to B"
+  },
+  {
+    "name": "pentagon_outer",
+    "passed": true,
+    "tiles": 4,
+    "outer_corners": 5,
+    "hole_corners": 3,
+    "reflections": 5,
+    "winding": 1,
+    "transport": "A to B"
+  },
+  {
+    "name": "heptagon_outer",
+    "passed": true,
+    "tiles": 5,
+    "outer_corners": 7,
+    "hole_corners": 3,
+    "reflections": 19,
+    "winding": 1,
+    "transport": "A to B"
+  }
+]

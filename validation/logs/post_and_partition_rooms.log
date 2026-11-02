@@ -1,0 +1,3 @@
+18 {'candidate_triangle_sets': 64, 'raw_rooms': 14, 'types': 5, 'orbit_sizes': Counter({2: 3, 4: 2})}
+19 {'candidate_triangle_sets': 576, 'raw_rooms': 84, 'types': 21, 'orbit_sizes': Counter({4: 21})}
+20_partition {'raw_rooms': 28, 'types': 8, 'orbit_sizes': Counter({4: 6, 2: 2})}
