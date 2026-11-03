@@ -2,7 +2,7 @@
 
 J. C. F. de Winter and George W. Tokarsky, 31 October 2026
 
-**Paper:** [unilluminable_rooms.pdf](unilluminable_rooms.pdf) (LaTeX source: [unilluminable_rooms.tex](unilluminable_rooms.tex))
+**Paper:** [unilluminable_rooms.pdf](https://github.com/JoostdeWinter/unilluminable-rooms/raw/main/unilluminable_rooms.pdf) (direct download) or [view on GitHub](unilluminable_rooms.pdf) (LaTeX source: [unilluminable_rooms.tex](unilluminable_rooms.tex))
 
 ## Abstract
 
